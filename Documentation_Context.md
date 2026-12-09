@@ -488,3 +488,11 @@ Before continuing development:
 - Added the open conversation view and Lead details to the Inbox page
 - Added the NexCognit logo to the sidebar and browser tab (assets/logo.webp, set in style.css and script.js)
 - Blurred bot tokens and Page access tokens in screenshots
+
+## Version 4 (December 2026, new docs design)
+
+- New look on every page through assets/style.css: Inter font, white sidebar like the app, soft blue active link, cleaner cards and screenshot frames (dark mode still works)
+- Home page: dark banner with Start setup and Connect a channel buttons, plus clickable 4 setup steps
+- Guide pages: steps shown as numbered blue circles (sections with class "content-section step"; numbers are automatic, so headings no longer start with "Step N —")
+- Guide pages: Previous / Next buttons at the bottom (nav class "page-nav"). Channels: Website → WhatsApp → Telegram → Messenger → Instagram. Integrations: Zoho CRM → Google Calendar
+- Ready but not used yet: yellow "warn-box" for warnings
